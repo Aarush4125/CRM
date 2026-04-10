@@ -1,0 +1,5 @@
+{
+  "name": "GraphCRM Intelligence",
+  "description": "A graph-driven CRM platform using GNN-inspired intelligence for lead scoring and marketing insights.",
+  "requestFramePermissions": []
+}
